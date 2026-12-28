@@ -1,0 +1,2 @@
+comparison,base,post,diff,lo,hi,p,n
+cross-fitted group thresholds minus no post-processing (EO gap),0.1149,0.0904,-0.0245,-0.0375,-0.0115,0.0021,10

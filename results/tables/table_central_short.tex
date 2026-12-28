@@ -1,0 +1,12 @@
+\begin{tabular}{lrrr}
+\toprule
+ & AUROC (internal) & AUROC (external) & ECE \\
+\midrule
+Logistic regression & 0.862 $\pm$ 0.005 & 0.853 $\pm$ 0.001 & 0.017 $\pm$ 0.002 \\
+Gradient boosting & 0.873 $\pm$ 0.004 & 0.863 $\pm$ 0.002 & 0.013 $\pm$ 0.004 \\
+Early-fusion MLP & 0.870 $\pm$ 0.005 & 0.860 $\pm$ 0.002 & 0.020 $\pm$ 0.005 \\
+Concat fusion & 0.872 $\pm$ 0.006 & 0.864 $\pm$ 0.005 & 0.017 $\pm$ 0.009 \\
+Transformer, no co-attention & 0.874 $\pm$ 0.005 & 0.864 $\pm$ 0.002 & 0.025 $\pm$ 0.017 \\
+Co-attention transformer & 0.874 $\pm$ 0.006 & 0.863 $\pm$ 0.003 & 0.023 $\pm$ 0.011 \\
+\bottomrule
+\end{tabular}

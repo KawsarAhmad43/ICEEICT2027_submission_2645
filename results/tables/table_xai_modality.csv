@@ -1,0 +1,5 @@
+,Attention (beta),Kernel SHAP,TreeSHAP (GBM),AUROC drop when removed
+clinical,0.446,0.544,0.544,0.563
+lab,0.397,0.392,0.353,0.422
+lifestyle,0.068,0.016,0.037,-0.009
+sdoh,0.09,0.048,0.067,0.023

@@ -1,0 +1,11 @@
+metric,vs,diff,lo,hi,p,p_holm
+te_auroc,Logistic regression,0.0124,0.0094,0.0154,0.0,0.0
+te_auroc,Gradient boosting,0.0013,-0.0004,0.0031,0.1096,0.3289
+te_auroc,Early-fusion MLP,0.0041,0.0009,0.0073,0.0185,0.0741
+te_auroc,Concat fusion,0.0016,-0.002,0.0052,0.3341,0.6683
+te_auroc,"Transformer, no co-attention",0.0001,-0.0014,0.0016,0.9162,0.9162
+ex_auroc,Logistic regression,0.0105,0.0083,0.0127,0.0,0.0
+ex_auroc,Gradient boosting,-0.0002,-0.003,0.0026,0.8992,1.0
+ex_auroc,Early-fusion MLP,0.0036,0.0011,0.0061,0.0098,0.0392
+ex_auroc,Concat fusion,-0.0005,-0.0046,0.0037,0.8027,1.0
+ex_auroc,"Transformer, no co-attention",-0.0006,-0.0025,0.0012,0.4736,1.0

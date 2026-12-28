@@ -1,0 +1,13 @@
+\begin{tabular}{lrrrrr}
+\toprule
+Method & AUROC & Ext. AUROC & EO gap & Asian AUROC & Asian sens. \\
+\midrule
+Local only & 0.815 $\pm$ 0.025 & 0.810 $\pm$ 0.026 & 0.222 $\pm$ 0.022 & 0.817 $\pm$ 0.025 & 0.624 $\pm$ 0.043 \\
+FedAvg & 0.858 $\pm$ 0.003 & 0.854 $\pm$ 0.004 & 0.151 $\pm$ 0.026 & 0.858 $\pm$ 0.011 & 0.715 $\pm$ 0.042 \\
+FedProx ($\mu$=0.01) & 0.858 $\pm$ 0.003 & 0.854 $\pm$ 0.005 & 0.148 $\pm$ 0.024 & 0.859 $\pm$ 0.010 & 0.724 $\pm$ 0.043 \\
+Fair-weighted FedAvg & 0.859 $\pm$ 0.003 & 0.854 $\pm$ 0.004 & 0.148 $\pm$ 0.027 & 0.860 $\pm$ 0.010 & 0.739 $\pm$ 0.044 \\
+FedAvg + adversary & 0.859 $\pm$ 0.006 & 0.855 $\pm$ 0.008 & 0.145 $\pm$ 0.035 & 0.861 $\pm$ 0.012 & 0.754 $\pm$ 0.077 \\
+Fair-weighted FedAvg + adversary & 0.863 $\pm$ 0.002 & 0.859 $\pm$ 0.002 & 0.142 $\pm$ 0.031 & 0.865 $\pm$ 0.008 & 0.735 $\pm$ 0.056 \\
+FedAvg, concat fusion & 0.863 $\pm$ 0.004 & 0.860 $\pm$ 0.005 & 0.168 $\pm$ 0.028 & 0.865 $\pm$ 0.005 & 0.709 $\pm$ 0.046 \\
+\bottomrule
+\end{tabular}

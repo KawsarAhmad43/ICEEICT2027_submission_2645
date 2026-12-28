@@ -1,0 +1,5 @@
+,Spearman across seeds,Top-10 overlap across seeds
+Attention,0.761,0.49
+Gradient x input,0.928,0.77
+TreeSHAP (GBM),0.938,0.9
+Kernel SHAP,0.877,0.833

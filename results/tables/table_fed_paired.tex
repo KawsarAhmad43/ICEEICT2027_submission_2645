@@ -1,0 +1,67 @@
+\begin{tabular}{lllrrrrr}
+\toprule
+ &  &  & diff & lo & hi & p & p\_holm \\
+alpha & metric & method &  &  &  &  &  \\
+\midrule
+\multirow[t]{16}{*}{0.1} & \multirow[t]{4}{*}{held\_auroc} & FedProx ($\mu$=0.01) & -0.000 & -0.001 & 0.001 & 0.976 & 1.000 \\
+ &  & Fair-weighted FedAvg & 0.001 & -0.001 & 0.002 & 0.423 & 1.000 \\
+ &  & FedAvg + adversary & 0.000 & -0.004 & 0.004 & 0.844 & 1.000 \\
+ &  & Fair-weighted FedAvg + adversary & 0.004 & 0.000 & 0.009 & 0.049 & 0.195 \\
+\cline{2-8}
+ & \multirow[t]{4}{*}{held\_eo\_gap} & FedProx ($\mu$=0.01) & -0.003 & -0.009 & 0.004 & 0.289 & 0.866 \\
+ &  & Fair-weighted FedAvg & -0.004 & -0.010 & 0.003 & 0.194 & 0.776 \\
+ &  & FedAvg + adversary & -0.006 & -0.054 & 0.041 & 0.723 & 1.000 \\
+ &  & Fair-weighted FedAvg + adversary & -0.009 & -0.068 & 0.049 & 0.684 & 1.000 \\
+\cline{2-8}
+ & \multirow[t]{4}{*}{held\_dp\_gap} & FedProx ($\mu$=0.01) & -0.001 & -0.009 & 0.007 & 0.791 & 1.000 \\
+ &  & Fair-weighted FedAvg & -0.004 & -0.012 & 0.005 & 0.300 & 1.000 \\
+ &  & FedAvg + adversary & -0.003 & -0.035 & 0.030 & 0.834 & 1.000 \\
+ &  & Fair-weighted FedAvg + adversary & -0.009 & -0.037 & 0.018 & 0.413 & 1.000 \\
+\cline{2-8}
+ & \multirow[t]{4}{*}{held\_asian\_auroc} & FedProx ($\mu$=0.01) & 0.001 & -0.001 & 0.003 & 0.274 & 0.485 \\
+ &  & Fair-weighted FedAvg & 0.002 & -0.001 & 0.006 & 0.132 & 0.485 \\
+ &  & FedAvg + adversary & 0.003 & -0.001 & 0.008 & 0.121 & 0.485 \\
+ &  & Fair-weighted FedAvg + adversary & 0.007 & -0.005 & 0.019 & 0.191 & 0.485 \\
+\cline{1-8} \cline{2-8}
+\multirow[t]{16}{*}{0.5} & \multirow[t]{4}{*}{held\_auroc} & FedProx ($\mu$=0.01) & 0.001 & -0.002 & 0.003 & 0.448 & 1.000 \\
+ &  & Fair-weighted FedAvg & -0.002 & -0.011 & 0.006 & 0.460 & 1.000 \\
+ &  & FedAvg + adversary & -0.004 & -0.014 & 0.007 & 0.368 & 1.000 \\
+ &  & Fair-weighted FedAvg + adversary & -0.004 & -0.016 & 0.008 & 0.388 & 1.000 \\
+\cline{2-8}
+ & \multirow[t]{4}{*}{held\_eo\_gap} & FedProx ($\mu$=0.01) & 0.014 & -0.006 & 0.034 & 0.120 & 0.360 \\
+ &  & Fair-weighted FedAvg & 0.026 & -0.027 & 0.078 & 0.246 & 0.360 \\
+ &  & FedAvg + adversary & 0.065 & -0.009 & 0.138 & 0.071 & 0.284 \\
+ &  & Fair-weighted FedAvg + adversary & 0.033 & -0.017 & 0.083 & 0.142 & 0.360 \\
+\cline{2-8}
+ & \multirow[t]{4}{*}{held\_dp\_gap} & FedProx ($\mu$=0.01) & 0.006 & -0.001 & 0.014 & 0.073 & 0.293 \\
+ &  & Fair-weighted FedAvg & 0.013 & -0.006 & 0.031 & 0.126 & 0.378 \\
+ &  & FedAvg + adversary & 0.033 & -0.015 & 0.080 & 0.128 & 0.378 \\
+ &  & Fair-weighted FedAvg + adversary & 0.017 & -0.009 & 0.044 & 0.143 & 0.378 \\
+\cline{2-8}
+ & \multirow[t]{4}{*}{held\_asian\_auroc} & FedProx ($\mu$=0.01) & -0.001 & -0.003 & 0.002 & 0.542 & 0.542 \\
+ &  & Fair-weighted FedAvg & -0.005 & -0.015 & 0.005 & 0.211 & 0.422 \\
+ &  & FedAvg + adversary & -0.007 & -0.016 & 0.003 & 0.130 & 0.391 \\
+ &  & Fair-weighted FedAvg + adversary & -0.008 & -0.015 & -0.001 & 0.034 & 0.136 \\
+\cline{1-8} \cline{2-8}
+\multirow[t]{16}{*}{100} & \multirow[t]{4}{*}{held\_auroc} & FedProx ($\mu$=0.01) & -0.000 & -0.000 & 0.000 & 0.933 & 1.000 \\
+ &  & Fair-weighted FedAvg & -0.001 & -0.002 & 0.001 & 0.318 & 1.000 \\
+ &  & FedAvg + adversary & 0.002 & -0.002 & 0.006 & 0.262 & 1.000 \\
+ &  & Fair-weighted FedAvg + adversary & 0.001 & -0.003 & 0.006 & 0.510 & 1.000 \\
+\cline{2-8}
+ & \multirow[t]{4}{*}{held\_eo\_gap} & FedProx ($\mu$=0.01) & 0.006 & -0.008 & 0.020 & 0.278 & 0.799 \\
+ &  & Fair-weighted FedAvg & -0.003 & -0.011 & 0.006 & 0.445 & 0.799 \\
+ &  & FedAvg + adversary & -0.024 & -0.059 & 0.011 & 0.133 & 0.531 \\
+ &  & Fair-weighted FedAvg + adversary & -0.020 & -0.064 & 0.024 & 0.267 & 0.799 \\
+\cline{2-8}
+ & \multirow[t]{4}{*}{held\_dp\_gap} & FedProx ($\mu$=0.01) & 0.003 & -0.009 & 0.015 & 0.501 & 1.000 \\
+ &  & Fair-weighted FedAvg & -0.001 & -0.008 & 0.005 & 0.666 & 1.000 \\
+ &  & FedAvg + adversary & -0.018 & -0.043 & 0.008 & 0.125 & 0.501 \\
+ &  & Fair-weighted FedAvg + adversary & -0.016 & -0.046 & 0.014 & 0.208 & 0.625 \\
+\cline{2-8}
+ & \multirow[t]{4}{*}{held\_asian\_auroc} & FedProx ($\mu$=0.01) & -0.000 & -0.001 & 0.001 & 0.327 & 0.982 \\
+ &  & Fair-weighted FedAvg & -0.001 & -0.004 & 0.001 & 0.200 & 0.801 \\
+ &  & FedAvg + adversary & -0.003 & -0.013 & 0.008 & 0.524 & 1.000 \\
+ &  & Fair-weighted FedAvg + adversary & 0.000 & -0.008 & 0.008 & 0.989 & 1.000 \\
+\cline{1-8} \cline{2-8}
+\bottomrule
+\end{tabular}

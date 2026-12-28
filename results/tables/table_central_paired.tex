@@ -1,0 +1,19 @@
+\begin{tabular}{llrrrrr}
+\toprule
+ &  & diff & lo & hi & p & p\_holm \\
+metric & vs &  &  &  &  &  \\
+\midrule
+\multirow[t]{5}{*}{te\_auroc} & Logistic regression & 0.012 & 0.009 & 0.015 & 0.000 & 0.000 \\
+ & Gradient boosting & 0.001 & -0.000 & 0.003 & 0.110 & 0.329 \\
+ & Early-fusion MLP & 0.004 & 0.001 & 0.007 & 0.018 & 0.074 \\
+ & Concat fusion & 0.002 & -0.002 & 0.005 & 0.334 & 0.668 \\
+ & Transformer, no co-attention & 0.000 & -0.001 & 0.002 & 0.916 & 0.916 \\
+\cline{1-7}
+\multirow[t]{5}{*}{ex\_auroc} & Logistic regression & 0.011 & 0.008 & 0.013 & 0.000 & 0.000 \\
+ & Gradient boosting & -0.000 & -0.003 & 0.003 & 0.899 & 1.000 \\
+ & Early-fusion MLP & 0.004 & 0.001 & 0.006 & 0.010 & 0.039 \\
+ & Concat fusion & -0.001 & -0.005 & 0.004 & 0.803 & 1.000 \\
+ & Transformer, no co-attention & -0.001 & -0.003 & 0.001 & 0.474 & 1.000 \\
+\cline{1-7}
+\bottomrule
+\end{tabular}

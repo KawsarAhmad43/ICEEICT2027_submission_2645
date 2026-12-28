@@ -1,0 +1,6 @@
+,mean
+att_vs_kshap,0.601
+att_vs_gxi,0.592
+kshap_vs_gxi,0.761
+att_vs_kshap_top10,0.467
+per_sample,0.278

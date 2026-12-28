@@ -1,0 +1,11 @@
+numpy
+pandas
+scikit-learn
+scipy
+matplotlib
+torch
+shap
+joblib
+nbformat
+jupyter
+flwr[simulation]==1.40.0

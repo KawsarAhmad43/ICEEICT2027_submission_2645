@@ -1,0 +1,6 @@
+model,mean,std,count
+Centralised,0.516,,1
+FedAvg,0.509,0.005,5
+"FedAvg, sigma=0.03",0.507,0.006,5
+"FedAvg, sigma=0.3",0.503,0.004,5
+"FedAvg, sigma=1.0",0.504,0.006,5

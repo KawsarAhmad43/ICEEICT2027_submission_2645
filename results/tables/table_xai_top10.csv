@@ -1,0 +1,11 @@
+,Attention,TreeSHAP (GBM),Kernel SHAP
+0,sex,age,famhx
+1,age,famhx,age
+2,hchol_dx,acr,acr
+3,famhx,waist,tchol
+4,htn_dx,hchol_dx,hchol_dx
+5,dbp,tchol,waist
+6,waist,trig,ast
+7,tchol,htn_dx,trig
+8,sbp,ggt,htn_dx
+9,acr,born_us,born_us

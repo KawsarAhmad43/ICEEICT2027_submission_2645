@@ -1,0 +1,12 @@
+,,asian_auroc,asian_auroc,asian_tpr,asian_tpr
+,,mean,std,mean,std
+n_real,setting,,,,
+50,none,0.872,0.002,0.678,0.037
+50,real extra,0.873,0.003,0.68,0.019
+50,synthetic,0.872,0.002,0.666,0.044
+100,none,0.872,0.003,0.676,0.057
+100,real extra,0.874,0.003,0.708,0.054
+100,synthetic,0.872,0.002,0.702,0.039
+200,none,0.872,0.003,0.708,0.031
+200,real extra,0.875,0.003,0.72,0.041
+200,synthetic,0.872,0.003,0.698,0.035
